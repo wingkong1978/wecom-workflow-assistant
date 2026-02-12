@@ -1,0 +1,44 @@
+# 企业微信配置
+wecom:
+  corp_id: "your-corp-id"
+  agent_id: "your-agent-id"
+  secret: "your-secret"
+  token: "your-token"
+  encoding_aes_key: "your-encoding-aes-key"
+
+# Claude API 配置
+claude:
+  api_key: "your-claude-api-key"
+  base_url: "https://api.anthropic.com"
+  model: "claude-sonnet-4-5"
+
+# Web 服务配置
+server:
+  host: "0.0.0.0"
+  port: 5000
+  debug: false
+
+# 日志配置
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  rotation: "10 MB"
+  retention: "7 days"
+
+# 工作流配置
+workflows:
+  approval:
+    enabled: true
+    auto_approve_threshold: 1000  # 自动审批金额阈值
+  
+  task:
+    enabled: true
+    default_reminder: true
+  
+  meeting:
+    enabled: true
+    default_duration: 60  # 默认会议时长（分钟）
+  
+  reminder:
+    enabled: true
+    max_reminders_per_user: 20  # 每个用户最大提醒数

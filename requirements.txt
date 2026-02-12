@@ -1,0 +1,30 @@
+# Web 框架
+flask>=2.3.0
+
+# 企业微信 SDK
+wechatpy>=1.8.0
+pycryptodome>=3.18.0
+
+# HTTP 请求
+requests>=2.31.0
+
+# 日志
+loguru>=0.7.0
+
+# 配置解析
+pyyaml>=6.0.1
+
+# 数据处理
+pandas>=2.0.0
+
+# 时间解析（可选）
+# dateparser>=1.1.0
+
+# 测试
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# 代码检查
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
