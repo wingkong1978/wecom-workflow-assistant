@@ -16,6 +16,7 @@ pyyaml>=6.0.1
 
 # 数据处理
 pandas>=2.0.0
+openpyxl>=3.1.0
 
 # 时间解析（可选）
 # dateparser>=1.1.0
